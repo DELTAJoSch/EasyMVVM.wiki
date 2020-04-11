@@ -1,1 +1,2 @@
-delegate
+# DelegateCommand
+TODO: ADD DOCUMENTATION

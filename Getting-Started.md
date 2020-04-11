@@ -1,1 +1,2 @@
-test
+# Getting Started
+TODO: ADD DOCUMENTATION
