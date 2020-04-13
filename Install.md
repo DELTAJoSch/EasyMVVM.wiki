@@ -11,6 +11,6 @@ Right-Click your project and select "Manage NuGet Packages".
 
 ![Manage NuGet Packages](images/manage_nuget_packages.png)
 
-Inside the now open window, select the tab "Browse" and search for EasyMVVM. Click the "Install" Button on the right-hand side of the window.
+Inside the now open window, select the tab "Browse" and search for Easy_MVVM. Click the "Install" Button on the right-hand side of the window.
 
 Congratulations - EasyMVVM has been added too your project!
